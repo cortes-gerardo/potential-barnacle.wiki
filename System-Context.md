@@ -1,10 +1,6 @@
 # System Context
 
-Reporter -> System
-
-Project Manager -> System
-
-Developer -> System
+[[/images/System-Context.png]]
 
 ## Actors
 
@@ -23,6 +19,6 @@ Developer -> System
 - The system must allow a *Project Manager* to assign or unassign *Developers* to a *Project*
 - The system must allow a *Project Manager* to review, accept or deny any *Ticket* related to a owned *Project*
 - The system must allow a *Project Manager* to assign or unassign a *Ticket* to a *Developer*
-- The system must allow a *Developer* to review all *Tickets* on a *Project* he/she belongs 
+- The system must allow a *Developer* to review all *Tickets* on a *Project* he/she belongs
 - The system must allow a *Developer* to assign or unassign a *Ticket* to itself
 - The system must allow a *Developer* to change the status of a *Ticket*
