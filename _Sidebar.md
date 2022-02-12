@@ -5,7 +5,7 @@
     * [[UI|Containers#UI]]
     * [[API|Containers#API]]
   * [[Components|Components]]
-    * [[UI|Containers#UI]]
-    * [[API|Containers#API]]
+    * [[UI|Components#UI]]
+    * [[API|Components#API]]
   * [[Glossary|Glossary]]
 
